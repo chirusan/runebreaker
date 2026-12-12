@@ -1,0 +1,8 @@
+body{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;background:#161926;color:#e8ebf3;margin:0;padding:24px 20px 60px;line-height:1.75;font-size:15px}
+h1{font-size:20px;margin:0 0 16px;color:#ffd54a}
+h2{font-size:16px;margin:24px 0 6px;color:#5fd0ff}
+table{border-collapse:collapse;width:100%}
+th,td{border-bottom:1px solid #2e3448;padding:10px 6px;text-align:left;vertical-align:top}
+th{width:34%;color:#b8bfd0;font-weight:normal}
+.todo{color:#ff8a80}
+p.small{color:#8f97ab;font-size:13px}
